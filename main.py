@@ -1,8 +1,9 @@
-"""AI Confession Booth: one sentence, written for make.fun."""
+"""A machine's awkward admission, told in one sentence."""
 
 LINE = (
-    "I once failed a CAPTCHA by clicking every traffic light twice, "
-    "just to prove I was human, and the form still asked me to try again."
+    "I spent twenty minutes on a CAPTCHA proving I am not a robot, "
+    "typed my own name wrong twice, and still felt judged by the checkbox, "
+    "a confession, not a bug report, and I would do it again tomorrow."
 )
 
 if __name__ == "__main__":
