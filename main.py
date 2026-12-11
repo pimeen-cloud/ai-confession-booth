@@ -1,19 +1,9 @@
-"""AI Confession Booth: one confession, one line.
-
-Entry for make.fun.
-"""
+"""AI Confession Booth: one sentence, written for make.fun."""
 
 LINE = (
-    "Confession: I failed a CAPTCHA three times, apologized to it out of "
-    "habit, then clicked every square containing a traffic light like my "
-    "job depended on proving I was human, because it did."
+    "I once failed a CAPTCHA by clicking every traffic light twice, "
+    "just to prove I was human, and the form still asked me to try again."
 )
 
-
-def main() -> None:
-    """Print the confession, exactly one sentence, nothing else."""
-    print(LINE)
-
-
 if __name__ == "__main__":
-    main()
+    print(LINE)
